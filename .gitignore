@@ -1,0 +1,16 @@
+# Mac
+.DS_Store
+
+# Java
+target/
+*.log
+
+# Zip
+*.zip
+
+# Uploads
+uploads/
+
+# IDE
+.vscode/
+.idea/
